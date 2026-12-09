@@ -1,0 +1,8 @@
+# CPU-only. Install torch from PyPI (default index works on most machines):
+#   pip install -r requirements.txt
+# If torch fails to find a wheel, use the official CPU index once:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+biopython>=1.83
+numpy>=1.24
+torch>=2.1
+transformers>=4.40
