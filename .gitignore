@@ -3,3 +3,7 @@ __pycache__/
 *.npy
 .venv/
 venv/
+# Assignment 4 build outputs (regenerate with run_pipeline.sh)
+04_antibody_antigen_db/structures/
+04_antibody_antigen_db/exports/
+*.sqlite
